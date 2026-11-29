@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/11/29 18:00:00",
+  "updated_at": "2026/11/29 19:00:00",
   "usd_jpy": 159.52,
   "series": {
     "18promax": [
@@ -170,7 +170,7 @@
             "ichiban": 329000,
             "iShift": "down",
             "rakuen": 329000,
-            "rShift": "down",
+            "rShift": "",
             "rudeya": 329000,
             "uShift": "down",
             "mobilemix": 329000,
@@ -328,7 +328,7 @@
             "ichiban": 204000,
             "iShift": "",
             "rakuen": 204500,
-            "rShift": "up",
+            "rShift": "",
             "rudeya": 204000,
             "uShift": "",
             "mobilemix": 204000,
@@ -654,7 +654,7 @@
             "ichiban": 465000,
             "iShift": "",
             "rakuen": 465500,
-            "rShift": "up",
+            "rShift": "",
             "rudeya": 465000,
             "uShift": "",
             "mobilemix": 465000,
@@ -670,7 +670,7 @@
             "ichiban": 465000,
             "iShift": "",
             "rakuen": 466000,
-            "rShift": "up",
+            "rShift": "",
             "rudeya": 465000,
             "uShift": "",
             "mobilemix": 465000,
