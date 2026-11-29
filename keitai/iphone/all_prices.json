@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/11/29 17:00:00",
+  "updated_at": "2026/11/29 18:00:00",
   "usd_jpy": 159.52,
   "series": {
     "18promax": [
@@ -10,7 +10,7 @@
           {
             "name": "バーガンディ",
             "chome": 227000,
-            "cShift": "up",
+            "cShift": "",
             "ichiban": 227000,
             "iShift": "up",
             "rakuen": 227000,
@@ -20,7 +20,7 @@
             "mobilemix": 227000,
             "mShift": "down",
             "mobaste": 227000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "下降↓"
           },
           {
@@ -86,7 +86,7 @@
             "rakuen": 258000,
             "rShift": "",
             "rudeya": 258000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 258000,
             "mShift": "",
             "mobaste": 259000,
@@ -292,7 +292,7 @@
           {
             "name": "バーガンディ",
             "chome": 209000,
-            "cShift": "up",
+            "cShift": "",
             "ichiban": 209000,
             "iShift": "up",
             "rakuen": 209000,
@@ -302,7 +302,7 @@
             "mobilemix": 209000,
             "mShift": "",
             "mobaste": 209000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "上昇↑"
           },
           {
@@ -394,7 +394,7 @@
           {
             "name": "シルバー",
             "chome": 237000,
-            "cShift": "up",
+            "cShift": "",
             "ichiban": 237000,
             "iShift": "",
             "rakuen": 237000,
