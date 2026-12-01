@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/01 10:00:00",
+  "updated_at": "2026/12/01 11:00:00",
   "usd_jpy": 159.63,
   "series": {
     "18promax": [
@@ -18,7 +18,7 @@
             "rudeya": 227000,
             "uShift": "",
             "mobilemix": 227000,
-            "mShift": "down",
+            "mShift": "",
             "mobaste": 227000,
             "sShift": "",
             "trend": "下降↓"
@@ -65,10 +65,10 @@
             "rShift": "down",
             "rudeya": 225500,
             "uShift": "",
-            "mobilemix": 225000,
-            "mShift": "",
-            "mobaste": 226000,
-            "sShift": "",
+            "mobilemix": 224000,
+            "mShift": "down",
+            "mobaste": 225000,
+            "sShift": "down",
             "trend": "下降↓"
           }
         ]
@@ -259,8 +259,8 @@
             "rShift": "down",
             "rudeya": 375000,
             "uShift": "",
-            "mobilemix": 376000,
-            "mShift": "up",
+            "mobilemix": 375000,
+            "mShift": "down",
             "mobaste": 375000,
             "sShift": "",
             "trend": "下降↓"
@@ -621,8 +621,8 @@
             "uShift": "",
             "mobilemix": 393000,
             "mShift": "",
-            "mobaste": 391000,
-            "sShift": "",
+            "mobaste": 389000,
+            "sShift": "down",
             "trend": "下降↓"
           },
           {
@@ -637,8 +637,8 @@
             "uShift": "",
             "mobilemix": 393000,
             "mShift": "",
-            "mobaste": 393000,
-            "sShift": "",
+            "mobaste": 391000,
+            "sShift": "down",
             "trend": "下降↓"
           }
         ]
