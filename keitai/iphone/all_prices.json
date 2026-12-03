@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/03 11:00:00",
+  "updated_at": "2026/12/03 12:00:02",
   "usd_jpy": 160.86,
   "series": {
     "18promax": [
@@ -9,66 +9,66 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 227000,
-            "cShift": "",
-            "ichiban": 227000,
-            "iShift": "",
+            "chome": 228000,
+            "cShift": "up",
+            "ichiban": 228000,
+            "iShift": "up",
             "rakuen": 227000,
             "rShift": "",
             "rudeya": 225000,
             "uShift": "down",
             "mobilemix": 228000,
             "mShift": "up",
-            "mobaste": 227000,
-            "sShift": "",
+            "mobaste": 228000,
+            "sShift": "up",
             "trend": "下降↓"
           },
           {
             "name": "ブラック",
-            "chome": 222000,
-            "cShift": "down",
-            "ichiban": 222000,
-            "iShift": "down",
+            "chome": 223000,
+            "cShift": "up",
+            "ichiban": 223000,
+            "iShift": "up",
             "rakuen": 223000,
             "rShift": "up",
             "rudeya": 220000,
             "uShift": "down",
             "mobilemix": 223000,
             "mShift": "down",
-            "mobaste": 221000,
-            "sShift": "down",
+            "mobaste": 222000,
+            "sShift": "up",
             "trend": "下降↓"
           },
           {
             "name": "シルバー",
-            "chome": 222000,
-            "cShift": "down",
-            "ichiban": 222000,
-            "iShift": "down",
+            "chome": 223000,
+            "cShift": "up",
+            "ichiban": 223000,
+            "iShift": "up",
             "rakuen": 223000,
             "rShift": "up",
             "rudeya": 220000,
             "uShift": "down",
             "mobilemix": 223000,
             "mShift": "",
-            "mobaste": 221000,
-            "sShift": "down",
+            "mobaste": 222000,
+            "sShift": "up",
             "trend": "下降↓"
           },
           {
             "name": "グレイシャー",
-            "chome": 222000,
-            "cShift": "down",
-            "ichiban": 222000,
-            "iShift": "down",
+            "chome": 223000,
+            "cShift": "up",
+            "ichiban": 223000,
+            "iShift": "up",
             "rakuen": 223000,
             "rShift": "up",
             "rudeya": 220000,
             "uShift": "down",
             "mobilemix": 223000,
             "mShift": "down",
-            "mobaste": 223000,
-            "sShift": "down",
+            "mobaste": 224000,
+            "sShift": "up",
             "trend": "下降↓"
           }
         ]
@@ -318,7 +318,7 @@
             "mobilemix": 208000,
             "mShift": "up",
             "mobaste": 207500,
-            "sShift": "up",
+            "sShift": "",
             "trend": "上昇↑"
           },
           {
@@ -334,7 +334,7 @@
             "mobilemix": 206000,
             "mShift": "up",
             "mobaste": 205500,
-            "sShift": "up",
+            "sShift": "",
             "trend": "上昇↑"
           },
           {
@@ -350,7 +350,7 @@
             "mobilemix": 208000,
             "mShift": "up",
             "mobaste": 207500,
-            "sShift": "up",
+            "sShift": "",
             "trend": "上昇↑"
           }
         ]
@@ -577,7 +577,7 @@
             "cShift": "up",
             "ichiban": 352000,
             "iShift": "up",
-            "rakuen": 351000,
+            "rakuen": 352000,
             "rShift": "up",
             "rudeya": 350000,
             "uShift": "down",
