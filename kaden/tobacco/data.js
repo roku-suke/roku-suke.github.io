@@ -1,35 +1,5 @@
 window.TOBACCO_DATA = [
   {
-    "name": "IQOS ILUMA i PRIME ビヨンド モデル",
-    "memo": "IQOS",
-    "category": "IQOS",
-    "jan": "7622100549437",
-    "buy_price": 12300,
-    "chome_url": "https://www.1-chome.com/wineDetail/12020/12057",
-    "official_top3": [],
-    "all_top3": [
-      {
-        "shop": "ノア商社 楽天市場店",
-        "price": 15180,
-        "profit": -2880,
-        "profit_rate": -18.97,
-        "postage_flag": 1,
-        "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3gvo.mmy993ca.g00u3gvo.mmy9aa22/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F7622100549437%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10004643%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      },
-      {
-        "shop": "らいぶshop",
-        "price": 15479,
-        "profit": -3179,
-        "profit_rate": -20.54,
-        "postage_flag": 1,
-        "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10021853%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10021700%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      }
-    ],
-    "updated_at": "2026-12-04 11:40:00"
-  },
-  {
     "name": "IQOS ILUMA i PRIME ミッドナイトブラック",
     "memo": "IQOS",
     "category": "IQOS",
@@ -50,33 +20,33 @@ window.TOBACCO_DATA = [
     "all_top3": [
       {
         "shop": "MoriMoriStor",
-        "price": 9558,
-        "profit": -2258,
-        "profit_rate": -23.62,
+        "price": 9548,
+        "profit": -2248,
+        "profit_rate": -23.54,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F7622100834380%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10187494%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       },
       {
         "shop": "ノア商社 楽天市場店",
-        "price": 9558,
-        "profit": -2258,
-        "profit_rate": -23.62,
+        "price": 9548,
+        "profit": -2248,
+        "profit_rate": -23.54,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3gvo.mmy993ca.g00u3gvo.mmy9aa22/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F7622100834380%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10001999%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       },
       {
         "shop": "らいぶshop",
-        "price": 9559,
-        "profit": -2259,
-        "profit_rate": -23.63,
+        "price": 9549,
+        "profit": -2249,
+        "profit_rate": -23.55,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10015080%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10015023%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i PRIME ブリーズブルー",
@@ -99,18 +69,18 @@ window.TOBACCO_DATA = [
     "all_top3": [
       {
         "shop": "MoriMoriStor",
-        "price": 8843,
-        "profit": -2543,
-        "profit_rate": -28.76,
+        "price": 8831,
+        "profit": -2531,
+        "profit_rate": -28.66,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F7622100834465%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10187516%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       },
       {
         "shop": "らいぶshop",
-        "price": 8844,
-        "profit": -2544,
-        "profit_rate": -28.77,
+        "price": 8832,
+        "profit": -2532,
+        "profit_rate": -28.67,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10015079%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10015022%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
@@ -125,56 +95,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u5t8o.mmy99d8e.g00u5t8o.mmy9a6f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fange2022%2Fiqosilumaiprime%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fange2022%2Fi%2F10000195%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
-  },
-  {
-    "name": "IQOS ILUMA i PRIME ガーネットレッド限定モデル",
-    "memo": "IQOS",
-    "category": "IQOS",
-    "jan": "7622100834540",
-    "buy_price": 9300,
-    "chome_url": "https://www.1-chome.com/wineDetail/5662/5662",
-    "official_top3": [
-      {
-        "shop": "IQOS公式",
-        "price": 9980,
-        "profit": -680,
-        "profit_rate": -6.81,
-        "postage_flag": 1,
-        "is_official": true,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F6048%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000041%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      }
-    ],
-    "all_top3": [
-      {
-        "shop": "IQOS公式",
-        "price": 9980,
-        "profit": -680,
-        "profit_rate": -6.81,
-        "postage_flag": 1,
-        "is_official": true,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F6048%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000041%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      },
-      {
-        "shop": "らいぶshop",
-        "price": 11392,
-        "profit": -2092,
-        "profit_rate": -18.36,
-        "postage_flag": 1,
-        "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10015055%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10015210%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      },
-      {
-        "shop": "MoriMoriStor",
-        "price": 11393,
-        "profit": -2093,
-        "profit_rate": -18.37,
-        "postage_flag": 1,
-        "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F7622100834540%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10187526%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      }
-    ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i PRIME アスペングリーン",
@@ -195,113 +116,46 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10015796%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10015746%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
-    "name": "IQOS ILUMA i PRIME ミネラ モデル",
+    "name": "IQOS ILUMA i PRIME ビヨンド モデル",
     "memo": "IQOS",
     "category": "IQOS",
-    "jan": "7622100547464",
-    "buy_price": 10000,
-    "chome_url": "https://www.1-chome.com/wineDetail/6845/6875",
+    "jan": "7622100549437",
+    "buy_price": 12300,
+    "chome_url": "https://www.1-chome.com/wineDetail/12020/12057",
     "official_top3": [],
-    "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
-  },
-  {
-    "name": "IQOS ILUMA i PRIME リミックス",
-    "memo": "IQOS",
-    "category": "IQOS",
-    "jan": "7622100548454",
-    "buy_price": 14000,
-    "chome_url": "https://www.1-chome.com/wineDetail/9367/9400",
-    "official_top3": [],
-    "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
-  },
-  {
-    "name": "IQOS ILUMA i PRIME セレッティ モデル",
-    "memo": "IQOS",
-    "category": "IQOS",
-    "jan": "7622100547952",
-    "buy_price": 19000,
-    "chome_url": "https://www.1-chome.com/wineDetail/7298/7328",
-    "official_top3": [],
-    "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
-  },
-  {
-    "name": "IQOS ILUMA i PRIME サウンドソリアル モデル",
-    "memo": "IQOS",
-    "category": "IQOS",
-    "jan": "7622100549284",
-    "buy_price": 20000,
-    "chome_url": "https://www.1-chome.com/wineDetail/10786/10822",
-    "official_top3": [],
-    "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
-  },
-  {
-    "name": "IQOS ILUMA i PRIME エレクトリックパープル",
-    "memo": "IQOS",
-    "category": "IQOS",
-    "jan": "7622100548270",
-    "buy_price": 8200,
-    "chome_url": "https://www.1-chome.com/wineDetail/8218/8248",
-    "official_top3": [
-      {
-        "shop": "IQOS公式",
-        "price": 9980,
-        "profit": -1780,
-        "profit_rate": -17.84,
-        "postage_flag": 1,
-        "is_official": true,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F7904%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000094%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      }
-    ],
     "all_top3": [
       {
-        "shop": "IQOS公式",
-        "price": 9980,
-        "profit": -1780,
-        "profit_rate": -17.84,
+        "shop": "ノア商社 楽天市場店",
+        "price": 15180,
+        "profit": -2880,
+        "profit_rate": -18.97,
         "postage_flag": 1,
-        "is_official": true,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F7904%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000094%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+        "is_official": false,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3gvo.mmy993ca.g00u3gvo.mmy9aa22/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F7622100549437%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10004643%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       },
       {
         "shop": "らいぶshop",
-        "price": 10865,
-        "profit": -2665,
-        "profit_rate": -24.53,
+        "price": 15480,
+        "profit": -3180,
+        "profit_rate": -20.54,
         "postage_flag": 1,
         "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10020408%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10020307%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10021853%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10021700%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      },
+      {
+        "shop": "ECJOY!楽天市場店",
+        "price": 18399,
+        "profit": -6099,
+        "profit_rate": -33.15,
+        "postage_flag": 1,
+        "is_official": false,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00qet1o.mmy997a4.g00qet1o.mmy9a0f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F22379346%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecjoy%2Fi%2F93086053%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
-  },
-  {
-    "name": "IQOS ILUMA i PRIME 銀座限定モデルセット",
-    "memo": "IQOS",
-    "category": "IQOS",
-    "jan": "7622100549260",
-    "buy_price": 17000,
-    "chome_url": "https://www.1-chome.com/wineDetail/10576/10612",
-    "official_top3": [],
-    "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
-  },
-  {
-    "name": "IQOS ILUMA i PRIME アニバーサリーモデル（錫セット）",
-    "memo": "IQOS | （錫セット）",
-    "category": "IQOS",
-    "jan": "7622100546993",
-    "buy_price": 12000,
-    "chome_url": "https://www.1-chome.com/wineDetail/6123/6123",
-    "official_top3": [],
-    "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ミッドナイトブラック",
@@ -350,7 +204,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F6050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000032%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ブリーズブルー",
@@ -399,7 +253,162 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F6049%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000031%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
+  },
+  {
+    "name": "IQOS ILUMA i PRIME ガーネットレッド限定モデル",
+    "memo": "IQOS",
+    "category": "IQOS",
+    "jan": "7622100834540",
+    "buy_price": 9300,
+    "chome_url": "https://www.1-chome.com/wineDetail/5662/5662",
+    "official_top3": [
+      {
+        "shop": "IQOS公式",
+        "price": 9980,
+        "profit": -680,
+        "profit_rate": -6.81,
+        "postage_flag": 1,
+        "is_official": true,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F6048%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000041%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      }
+    ],
+    "all_top3": [
+      {
+        "shop": "IQOS公式",
+        "price": 9980,
+        "profit": -680,
+        "profit_rate": -6.81,
+        "postage_flag": 1,
+        "is_official": true,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F6048%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000041%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      },
+      {
+        "shop": "MoriMoriStor",
+        "price": 11379,
+        "profit": -2079,
+        "profit_rate": -18.27,
+        "postage_flag": 1,
+        "is_official": false,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F7622100834540%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10187526%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      },
+      {
+        "shop": "らいぶshop",
+        "price": 11380,
+        "profit": -2080,
+        "profit_rate": -18.28,
+        "postage_flag": 1,
+        "is_official": false,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10015055%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10015210%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      }
+    ],
+    "updated_at": "2026-12-04 17:40:00"
+  },
+  {
+    "name": "IQOS ILUMA i PRIME ミネラ モデル",
+    "memo": "IQOS",
+    "category": "IQOS",
+    "jan": "7622100547464",
+    "buy_price": 10000,
+    "chome_url": "https://www.1-chome.com/wineDetail/6845/6875",
+    "official_top3": [],
+    "all_top3": [],
+    "updated_at": "2026-12-04 17:40:00"
+  },
+  {
+    "name": "IQOS ILUMA i PRIME リミックス",
+    "memo": "IQOS",
+    "category": "IQOS",
+    "jan": "7622100548454",
+    "buy_price": 14000,
+    "chome_url": "https://www.1-chome.com/wineDetail/9367/9400",
+    "official_top3": [],
+    "all_top3": [],
+    "updated_at": "2026-12-04 17:40:00"
+  },
+  {
+    "name": "IQOS ILUMA i PRIME セレッティ モデル",
+    "memo": "IQOS",
+    "category": "IQOS",
+    "jan": "7622100547952",
+    "buy_price": 19000,
+    "chome_url": "https://www.1-chome.com/wineDetail/7298/7328",
+    "official_top3": [],
+    "all_top3": [],
+    "updated_at": "2026-12-04 17:40:00"
+  },
+  {
+    "name": "IQOS ILUMA i PRIME サウンドソリアル モデル",
+    "memo": "IQOS",
+    "category": "IQOS",
+    "jan": "7622100549284",
+    "buy_price": 20000,
+    "chome_url": "https://www.1-chome.com/wineDetail/10786/10822",
+    "official_top3": [],
+    "all_top3": [],
+    "updated_at": "2026-12-04 17:40:00"
+  },
+  {
+    "name": "IQOS ILUMA i PRIME エレクトリックパープル",
+    "memo": "IQOS",
+    "category": "IQOS",
+    "jan": "7622100548270",
+    "buy_price": 8200,
+    "chome_url": "https://www.1-chome.com/wineDetail/8218/8248",
+    "official_top3": [
+      {
+        "shop": "IQOS公式",
+        "price": 9980,
+        "profit": -1780,
+        "profit_rate": -17.84,
+        "postage_flag": 1,
+        "is_official": true,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F7904%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000094%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      }
+    ],
+    "all_top3": [
+      {
+        "shop": "IQOS公式",
+        "price": 9980,
+        "profit": -1780,
+        "profit_rate": -17.84,
+        "postage_flag": 1,
+        "is_official": true,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F7904%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000094%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      },
+      {
+        "shop": "らいぶshop",
+        "price": 10865,
+        "profit": -2665,
+        "profit_rate": -24.53,
+        "postage_flag": 1,
+        "is_official": false,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10020408%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10020307%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      }
+    ],
+    "updated_at": "2026-12-04 17:40:00"
+  },
+  {
+    "name": "IQOS ILUMA i PRIME 銀座限定モデルセット",
+    "memo": "IQOS",
+    "category": "IQOS",
+    "jan": "7622100549260",
+    "buy_price": 17000,
+    "chome_url": "https://www.1-chome.com/wineDetail/10576/10612",
+    "official_top3": [],
+    "all_top3": [],
+    "updated_at": "2026-12-04 17:40:00"
+  },
+  {
+    "name": "IQOS ILUMA i PRIME アニバーサリーモデル（錫セット）",
+    "memo": "IQOS | （錫セット）",
+    "category": "IQOS",
+    "jan": "7622100546993",
+    "buy_price": 12000,
+    "chome_url": "https://www.1-chome.com/wineDetail/6123/6123",
+    "official_top3": [],
+    "all_top3": [],
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ビビッドテラコッタ",
@@ -410,7 +419,7 @@ window.TOBACCO_DATA = [
     "chome_url": "https://www.1-chome.com/wineDetail/5657/5657",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i デジタルバイオレット",
@@ -450,7 +459,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F6052%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000034%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i リーフグリーン",
@@ -490,7 +499,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F6268%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000044%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ミネラ モデル",
@@ -501,7 +510,7 @@ window.TOBACCO_DATA = [
     "chome_url": "https://www.1-chome.com/wineDetail/6846/6876",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ビヨンド モデル",
@@ -522,7 +531,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10021852%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10021701%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i リミックス",
@@ -571,7 +580,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F7622100548478%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10195434%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i セレッティ モデル",
@@ -582,7 +591,7 @@ window.TOBACCO_DATA = [
     "chome_url": "https://www.1-chome.com/wineDetail/7299/7329",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ボールドルビー",
@@ -622,7 +631,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10021519%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10021396%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ギャラクシーブルー",
@@ -652,7 +661,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00ui14o.mmy997db.g00ui14o.mmy9a553/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fears%2F7622100548096%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fears%2Fi%2F10003406%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i エレクトリックパープル",
@@ -692,7 +701,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F7905%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000093%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i アニバーサリーモデル（錫セット）",
@@ -703,7 +712,7 @@ window.TOBACCO_DATA = [
     "chome_url": "https://www.1-chome.com/wineDetail/6124/6124",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE ミッドナイトブラック",
@@ -725,15 +734,6 @@ window.TOBACCO_DATA = [
     ],
     "all_top3": [
       {
-        "shop": "MoriMoriStor",
-        "price": 2980,
-        "profit": -980,
-        "profit_rate": -32.89,
-        "postage_flag": 1,
-        "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F7622100834649%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10187519%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      },
-      {
         "shop": "PANPANコスメ楽天市",
         "price": 2980,
         "profit": -980,
@@ -750,9 +750,18 @@ window.TOBACCO_DATA = [
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3gvo.mmy993ca.g00u3gvo.mmy9aa22/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F7622100834649%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10002357%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      },
+      {
+        "shop": "ギズモオンラインショップ",
+        "price": 3200,
+        "profit": -1200,
+        "profit_rate": -37.5,
+        "postage_flag": 1,
+        "is_official": false,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00ulk9o.mmy997a2.g00ulk9o.mmy9a21b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgizmo%2Fr-2080%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgizmo%2Fi%2F10000478%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE ブリーズブルー",
@@ -801,7 +810,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3gvo.mmy993ca.g00u3gvo.mmy9aa22/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F7622100834663%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10002356%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE デジタルバイオレット",
@@ -832,7 +841,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhg7o.mmy99bf0.g00uhg7o.mmy9aa3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiqos%2F7629%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiqos%2Fi%2F10000087%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE ビビッドテラコッタ",
@@ -843,7 +852,7 @@ window.TOBACCO_DATA = [
     "chome_url": "https://www.1-chome.com/wineDetail/5659/5659",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE リーフグリーン",
@@ -864,7 +873,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10015797%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10015747%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE ミネラ モデル",
@@ -885,7 +894,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u5t8o.mmy99d8e.g00u5t8o.mmy9a6f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fange2022%2Fiqosilumai_minera%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fange2022%2Fi%2F10000237%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE ビヨンド モデル",
@@ -898,18 +907,18 @@ window.TOBACCO_DATA = [
     "all_top3": [
       {
         "shop": "ノア商社 楽天市場店",
-        "price": 6371,
-        "profit": -2971,
-        "profit_rate": -46.63,
+        "price": 6361,
+        "profit": -2961,
+        "profit_rate": -46.55,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3gvo.mmy993ca.g00u3gvo.mmy9aa22/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F7622100549390%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10004642%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       },
       {
         "shop": "らいぶshop",
-        "price": 6372,
-        "profit": -2972,
-        "profit_rate": -46.64,
+        "price": 6362,
+        "profit": -2962,
+        "profit_rate": -46.56,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10021854%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10021702%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
@@ -924,7 +933,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u5t8o.mmy99d8e.g00u5t8o.mmy9a6f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fange2022%2Fiqosilumai_beyond%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fange2022%2Fi%2F10000319%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE リミックス",
@@ -963,7 +972,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10021104%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10021000%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE セレッティ モデル",
@@ -974,7 +983,7 @@ window.TOBACCO_DATA = [
     "chome_url": "https://www.1-chome.com/wineDetail/7300/7330",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE ボールドルビー",
@@ -1014,7 +1023,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10021518%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10021394%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE アニバーサリーモデル",
@@ -1035,7 +1044,7 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10016794%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10016707%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   },
   {
     "name": "IQOS ILUMA i ONE エレクトリックパープル",
@@ -1084,6 +1093,6 @@ window.TOBACCO_DATA = [
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00utfto.mmy99728.g00utfto.mmy9a291/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokai-online-shop21%2Fcompass1770169658%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftokai-online-shop21%2Fi%2F10000241%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2026-12-04 11:40:00"
+    "updated_at": "2026-12-04 17:40:00"
   }
 ];
