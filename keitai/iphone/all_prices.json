@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/04 18:00:00",
+  "updated_at": "2026/12/04 19:00:00",
   "usd_jpy": 160.74,
   "series": {
     "18promax": [
@@ -691,7 +691,7 @@
             "cShift": "",
             "ichiban": 550000,
             "iShift": "",
-            "rakuen": 545000,
+            "rakuen": 540000,
             "rShift": "down",
             "rudeya": 550000,
             "uShift": "",
@@ -707,7 +707,7 @@
             "cShift": "",
             "ichiban": 550000,
             "iShift": "",
-            "rakuen": 545000,
+            "rakuen": 540000,
             "rShift": "down",
             "rudeya": 550000,
             "uShift": "",
