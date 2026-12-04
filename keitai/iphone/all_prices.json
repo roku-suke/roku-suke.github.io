@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/04 15:00:00",
+  "updated_at": "2026/12/04 16:00:00",
   "usd_jpy": 160.74,
   "series": {
     "18promax": [
@@ -307,8 +307,8 @@
           },
           {
             "name": "ブラック",
-            "chome": 206500,
-            "cShift": "",
+            "chome": 208000,
+            "cShift": "up",
             "ichiban": 206500,
             "iShift": "",
             "rakuen": 207000,
@@ -323,8 +323,8 @@
           },
           {
             "name": "シルバー",
-            "chome": 204500,
-            "cShift": "",
+            "chome": 206000,
+            "cShift": "up",
             "ichiban": 204500,
             "iShift": "",
             "rakuen": 204500,
@@ -339,8 +339,8 @@
           },
           {
             "name": "グレイシャー",
-            "chome": 206500,
-            "cShift": "",
+            "chome": 208000,
+            "cShift": "up",
             "ichiban": 206500,
             "iShift": "",
             "rakuen": 207000,
