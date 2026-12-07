@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/07 16:00:00",
+  "updated_at": "2026/12/07 17:00:00",
   "usd_jpy": 160.72,
   "series": {
     "18promax": [
@@ -25,8 +25,8 @@
           },
           {
             "name": "ブラック",
-            "chome": 224000,
-            "cShift": "up",
+            "chome": 223000,
+            "cShift": "down",
             "ichiban": 223000,
             "iShift": "",
             "rakuen": 224000,
@@ -35,14 +35,30 @@
             "uShift": "up",
             "mobilemix": 223000,
             "mShift": "down",
-            "mobaste": 224000,
-            "sShift": "up",
+            "mobaste": 223000,
+            "sShift": "down",
             "trend": "下降↓"
           },
           {
             "name": "シルバー",
-            "chome": 224000,
-            "cShift": "up",
+            "chome": 223000,
+            "cShift": "down",
+            "ichiban": 223000,
+            "iShift": "",
+            "rakuen": 224000,
+            "rShift": "up",
+            "rudeya": 224000,
+            "uShift": "up",
+            "mobilemix": 223000,
+            "mShift": "down",
+            "mobaste": 223000,
+            "sShift": "down",
+            "trend": "下降↓"
+          },
+          {
+            "name": "グレイシャー",
+            "chome": 223000,
+            "cShift": "down",
             "ichiban": 223000,
             "iShift": "",
             "rakuen": 224000,
@@ -52,23 +68,7 @@
             "mobilemix": 223000,
             "mShift": "down",
             "mobaste": 224000,
-            "sShift": "up",
-            "trend": "下降↓"
-          },
-          {
-            "name": "グレイシャー",
-            "chome": 224000,
-            "cShift": "up",
-            "ichiban": 223000,
-            "iShift": "",
-            "rakuen": 224000,
-            "rShift": "up",
-            "rudeya": 224000,
-            "uShift": "up",
-            "mobilemix": 223000,
-            "mShift": "down",
-            "mobaste": 225000,
-            "sShift": "up",
+            "sShift": "down",
             "trend": "下降↓"
           }
         ]
