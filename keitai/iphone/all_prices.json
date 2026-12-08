@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/08 10:00:00",
+  "updated_at": "2026/12/08 11:00:00",
   "usd_jpy": 160.36,
   "series": {
     "18promax": [
@@ -17,8 +17,8 @@
             "rShift": "up",
             "rudeya": 229000,
             "uShift": "up",
-            "mobilemix": 230000,
-            "mShift": "down",
+            "mobilemix": 231100,
+            "mShift": "up",
             "mobaste": 230000,
             "sShift": "up",
             "trend": "横ばい→"
@@ -67,7 +67,7 @@
             "uShift": "up",
             "mobilemix": 223000,
             "mShift": "down",
-            "mobaste": 224000,
+            "mobaste": 223000,
             "sShift": "down",
             "trend": "下降↓"
           }
@@ -317,8 +317,8 @@
             "uShift": "",
             "mobilemix": 209000,
             "mShift": "",
-            "mobaste": 209000,
-            "sShift": "",
+            "mobaste": 209500,
+            "sShift": "up",
             "trend": "上昇↑"
           },
           {
@@ -333,8 +333,8 @@
             "uShift": "",
             "mobilemix": 207000,
             "mShift": "",
-            "mobaste": 207000,
-            "sShift": "",
+            "mobaste": 207500,
+            "sShift": "up",
             "trend": "上昇↑"
           },
           {
@@ -349,8 +349,8 @@
             "uShift": "",
             "mobilemix": 209000,
             "mShift": "",
-            "mobaste": 209000,
-            "sShift": "",
+            "mobaste": 209500,
+            "sShift": "up",
             "trend": "上昇↑"
           }
         ]
@@ -583,7 +583,7 @@
             "uShift": "down",
             "mobilemix": 354000,
             "mShift": "",
-            "mobaste": 349000,
+            "mobaste": 350000,
             "sShift": "up",
             "trend": "下降↓"
           },
@@ -599,7 +599,7 @@
             "uShift": "down",
             "mobilemix": 354000,
             "mShift": "",
-            "mobaste": 351000,
+            "mobaste": 352000,
             "sShift": "up",
             "trend": "下降↓"
           }
@@ -621,8 +621,8 @@
             "uShift": "down",
             "mobilemix": 393000,
             "mShift": "",
-            "mobaste": 386000,
-            "sShift": "down",
+            "mobaste": 388000,
+            "sShift": "up",
             "trend": "下降↓"
           },
           {
@@ -637,8 +637,8 @@
             "uShift": "down",
             "mobilemix": 393000,
             "mShift": "",
-            "mobaste": 388000,
-            "sShift": "down",
+            "mobaste": 390000,
+            "sShift": "up",
             "trend": "下降↓"
           }
         ]
