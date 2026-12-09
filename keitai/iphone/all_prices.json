@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/09 08:00:00",
+  "updated_at": "2026/12/09 09:00:00",
   "usd_jpy": 160.36,
   "series": {
     "18promax": [
@@ -308,7 +308,7 @@
           {
             "name": "ブラック",
             "chome": 209000,
-            "cShift": "down",
+            "cShift": "",
             "ichiban": 209000,
             "iShift": "",
             "rakuen": 209500,
@@ -340,7 +340,7 @@
           {
             "name": "グレイシャー",
             "chome": 209000,
-            "cShift": "down",
+            "cShift": "",
             "ichiban": 209000,
             "iShift": "",
             "rakuen": 209500,
