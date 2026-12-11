@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/11 17:00:00",
+  "updated_at": "2026/12/11 18:00:00",
   "usd_jpy": 161.43,
   "series": {
     "18promax": [
@@ -9,8 +9,8 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 232000,
-            "cShift": "up",
+            "chome": 230000,
+            "cShift": "down",
             "ichiban": 229000,
             "iShift": "down",
             "rakuen": 230000,
@@ -41,8 +41,8 @@
           },
           {
             "name": "シルバー",
-            "chome": 222000,
-            "cShift": "down",
+            "chome": 223000,
+            "cShift": "up",
             "ichiban": 223000,
             "iShift": "",
             "rakuen": 223500,
