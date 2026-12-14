@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/14 18:00:00",
+  "updated_at": "2026/12/14 19:00:00",
   "usd_jpy": 161.4,
   "series": {
     "18promax": [
@@ -301,7 +301,7 @@
             "uShift": "down",
             "mobilemix": 208000,
             "mShift": "down",
-            "mobaste": 209000,
+            "mobaste": 208000,
             "sShift": "down",
             "trend": "上昇↑"
           },
@@ -317,7 +317,7 @@
             "uShift": "down",
             "mobilemix": 207000,
             "mShift": "down",
-            "mobaste": 209000,
+            "mobaste": 208000,
             "sShift": "down",
             "trend": "上昇↑"
           },
@@ -333,7 +333,7 @@
             "uShift": "down",
             "mobilemix": 205000,
             "mShift": "down",
-            "mobaste": 209000,
+            "mobaste": 208000,
             "sShift": "down",
             "trend": "上昇↑"
           },
@@ -349,7 +349,7 @@
             "uShift": "down",
             "mobilemix": 207000,
             "mShift": "down",
-            "mobaste": 209000,
+            "mobaste": 208000,
             "sShift": "down",
             "trend": "上昇↑"
           }
@@ -361,8 +361,8 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 244000,
-            "cShift": "up",
+            "chome": 243000,
+            "cShift": "down",
             "ichiban": 243000,
             "iShift": "down",
             "rakuen": 242000,
@@ -371,14 +371,14 @@
             "uShift": "",
             "mobilemix": 243000,
             "mShift": "down",
-            "mobaste": 244000,
-            "sShift": "up",
+            "mobaste": 243000,
+            "sShift": "down",
             "trend": "上昇↑"
           },
           {
             "name": "ブラック",
-            "chome": 244000,
-            "cShift": "up",
+            "chome": 243000,
+            "cShift": "down",
             "ichiban": 243000,
             "iShift": "down",
             "rakuen": 242000,
@@ -387,14 +387,14 @@
             "uShift": "",
             "mobilemix": 243000,
             "mShift": "down",
-            "mobaste": 244000,
-            "sShift": "up",
+            "mobaste": 243000,
+            "sShift": "down",
             "trend": "上昇↑"
           },
           {
             "name": "シルバー",
-            "chome": 238000,
-            "cShift": "up",
+            "chome": 237000,
+            "cShift": "down",
             "ichiban": 237000,
             "iShift": "down",
             "rakuen": 238000,
@@ -403,14 +403,14 @@
             "uShift": "",
             "mobilemix": 237000,
             "mShift": "down",
-            "mobaste": 244000,
-            "sShift": "up",
+            "mobaste": 243000,
+            "sShift": "down",
             "trend": "上昇↑"
           },
           {
             "name": "グレイシャー",
-            "chome": 244000,
-            "cShift": "up",
+            "chome": 243000,
+            "cShift": "down",
             "ichiban": 243000,
             "iShift": "down",
             "rakuen": 242000,
@@ -419,8 +419,8 @@
             "uShift": "",
             "mobilemix": 243000,
             "mShift": "down",
-            "mobaste": 244000,
-            "sShift": "up",
+            "mobaste": 243000,
+            "sShift": "down",
             "trend": "上昇↑"
           }
         ]
@@ -613,7 +613,7 @@
             "name": "スターホワイト",
             "chome": 386000,
             "cShift": "down",
-            "ichiban": 386000,
+            "ichiban": 384000,
             "iShift": "down",
             "rakuen": 385000,
             "rShift": "down",
@@ -629,7 +629,7 @@
             "name": "ナイトスカイ",
             "chome": 388000,
             "cShift": "down",
-            "ichiban": 388000,
+            "ichiban": 386000,
             "iShift": "down",
             "rakuen": 387000,
             "rShift": "down",
@@ -651,8 +651,8 @@
             "name": "スターホワイト",
             "chome": 460000,
             "cShift": "",
-            "ichiban": 460000,
-            "iShift": "",
+            "ichiban": 459000,
+            "iShift": "down",
             "rakuen": 459000,
             "rShift": "down",
             "rudeya": 460000,
@@ -667,8 +667,8 @@
             "name": "ナイトスカイ",
             "chome": 460000,
             "cShift": "",
-            "ichiban": 460000,
-            "iShift": "",
+            "ichiban": 459000,
+            "iShift": "down",
             "rakuen": 459000,
             "rShift": "down",
             "rudeya": 460000,
