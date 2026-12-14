@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/14 17:00:00",
+  "updated_at": "2026/12/14 18:00:00",
   "usd_jpy": 161.4,
   "series": {
     "18promax": [
@@ -291,9 +291,9 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 209000,
+            "chome": 208000,
             "cShift": "down",
-            "ichiban": 209000,
+            "ichiban": 208000,
             "iShift": "down",
             "rakuen": 209000,
             "rShift": "down",
@@ -307,9 +307,9 @@
           },
           {
             "name": "ブラック",
-            "chome": 208000,
+            "chome": 207000,
             "cShift": "down",
-            "ichiban": 208000,
+            "ichiban": 207000,
             "iShift": "down",
             "rakuen": 208000,
             "rShift": "down",
@@ -323,9 +323,9 @@
           },
           {
             "name": "シルバー",
-            "chome": 206000,
+            "chome": 205000,
             "cShift": "down",
-            "ichiban": 207000,
+            "ichiban": 206000,
             "iShift": "down",
             "rakuen": 207000,
             "rShift": "down",
@@ -339,9 +339,9 @@
           },
           {
             "name": "グレイシャー",
-            "chome": 208000,
+            "chome": 207000,
             "cShift": "down",
-            "ichiban": 208000,
+            "ichiban": 207000,
             "iShift": "down",
             "rakuen": 208000,
             "rShift": "down",
