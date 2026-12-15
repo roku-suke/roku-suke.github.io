@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/15 18:00:00",
+  "updated_at": "2026/12/15 19:00:00",
   "usd_jpy": 161.76,
   "series": {
     "18promax": [
@@ -369,7 +369,7 @@
             "rShift": "down",
             "rudeya": null,
             "uShift": "",
-            "mobilemix": 242000,
+            "mobilemix": 240000,
             "mShift": "down",
             "mobaste": 242000,
             "sShift": "down",
@@ -385,7 +385,7 @@
             "rShift": "down",
             "rudeya": null,
             "uShift": "",
-            "mobilemix": 242000,
+            "mobilemix": 240000,
             "mShift": "down",
             "mobaste": 242000,
             "sShift": "down",
@@ -401,7 +401,7 @@
             "rShift": "down",
             "rudeya": null,
             "uShift": "",
-            "mobilemix": 236000,
+            "mobilemix": 234000,
             "mShift": "down",
             "mobaste": 242000,
             "sShift": "down",
@@ -417,7 +417,7 @@
             "rShift": "down",
             "rudeya": null,
             "uShift": "",
-            "mobilemix": 242000,
+            "mobilemix": 240000,
             "mShift": "down",
             "mobaste": 242000,
             "sShift": "down",
