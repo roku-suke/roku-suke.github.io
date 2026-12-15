@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/15 14:00:00",
+  "updated_at": "2026/12/15 15:00:00",
   "usd_jpy": 161.76,
   "series": {
     "18promax": [
@@ -613,7 +613,7 @@
             "name": "スターホワイト",
             "chome": 384000,
             "cShift": "down",
-            "ichiban": 384000,
+            "ichiban": 383000,
             "iShift": "down",
             "rakuen": 384000,
             "rShift": "down",
@@ -629,7 +629,7 @@
             "name": "ナイトスカイ",
             "chome": 386000,
             "cShift": "down",
-            "ichiban": 386000,
+            "ichiban": 385000,
             "iShift": "down",
             "rakuen": 386000,
             "rShift": "down",
