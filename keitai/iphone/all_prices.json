@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 16:00:00",
+  "updated_at": "2026/12/16 17:00:00",
   "usd_jpy": 161.88,
   "series": {
     "18promax": [
@@ -323,8 +323,8 @@
           },
           {
             "name": "シルバー",
-            "chome": 203000,
-            "cShift": "down",
+            "chome": 204000,
+            "cShift": "up",
             "ichiban": 204000,
             "iShift": "down",
             "rakuen": 204000,
@@ -393,8 +393,8 @@
           },
           {
             "name": "シルバー",
-            "chome": 235000,
-            "cShift": "down",
+            "chome": 236000,
+            "cShift": "up",
             "ichiban": 235000,
             "iShift": "down",
             "rakuen": 235000,
