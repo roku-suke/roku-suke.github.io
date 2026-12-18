@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 18:00:00",
+  "updated_at": "2026/12/18 19:00:00",
   "usd_jpy": 161.56,
   "series": {
     "18promax": [
@@ -373,7 +373,7 @@
             "mShift": "up",
             "mobaste": 241500,
             "sShift": "up",
-            "trend": "上昇↑"
+            "trend": "横ばい→"
           },
           {
             "name": "ブラック",
@@ -621,8 +621,8 @@
             "uShift": "",
             "mobilemix": 386000,
             "mShift": "",
-            "mobaste": 384000,
-            "sShift": "up",
+            "mobaste": 382000,
+            "sShift": "down",
             "trend": "下降↓"
           },
           {
@@ -637,8 +637,8 @@
             "uShift": "",
             "mobilemix": 386000,
             "mShift": "",
-            "mobaste": 386000,
-            "sShift": "up",
+            "mobaste": 384000,
+            "sShift": "down",
             "trend": "下降↓"
           }
         ]
