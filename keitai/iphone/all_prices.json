@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/19 15:00:00",
+  "updated_at": "2026/12/19 16:00:00",
   "usd_jpy": 161.7,
   "series": {
     "18promax": [
@@ -152,7 +152,7 @@
             "chome": 329000,
             "cShift": "",
             "ichiban": 329000,
-            "iShift": "up",
+            "iShift": "",
             "rakuen": 329000,
             "rShift": "up",
             "rudeya": 329000,
@@ -160,7 +160,7 @@
             "mobilemix": 329000,
             "mShift": "",
             "mobaste": 331000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "上昇↑"
           },
           {
@@ -168,7 +168,7 @@
             "chome": 331000,
             "cShift": "",
             "ichiban": 331000,
-            "iShift": "up",
+            "iShift": "",
             "rakuen": 330000,
             "rShift": "up",
             "rudeya": 331000,
@@ -176,7 +176,7 @@
             "mobilemix": 331000,
             "mShift": "",
             "mobaste": 331000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "横ばい→"
           },
           {
@@ -184,7 +184,7 @@
             "chome": 330000,
             "cShift": "",
             "ichiban": 330000,
-            "iShift": "up",
+            "iShift": "",
             "rakuen": 330000,
             "rShift": "up",
             "rudeya": 330000,
@@ -192,7 +192,7 @@
             "mobilemix": 330000,
             "mShift": "",
             "mobaste": 331000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "上昇↑"
           },
           {
@@ -200,7 +200,7 @@
             "chome": 331000,
             "cShift": "",
             "ichiban": 331000,
-            "iShift": "up",
+            "iShift": "",
             "rakuen": 330000,
             "rShift": "up",
             "rudeya": 331000,
@@ -208,7 +208,7 @@
             "mobilemix": 331000,
             "mShift": "",
             "mobaste": 331000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "横ばい→"
           }
         ]
