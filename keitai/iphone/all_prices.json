@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/19 08:00:00",
+  "updated_at": "2026/12/19 09:00:00",
   "usd_jpy": 161.56,
   "series": {
     "18promax": [
@@ -84,7 +84,7 @@
             "ichiban": 260000,
             "iShift": "",
             "rakuen": 260000,
-            "rShift": "up",
+            "rShift": "",
             "rudeya": 260000,
             "uShift": "",
             "mobilemix": 260000,
@@ -107,7 +107,7 @@
             "mShift": "up",
             "mobaste": 261500,
             "sShift": "down",
-            "trend": "横ばい→"
+            "trend": "上昇↑"
           },
           {
             "name": "シルバー",
