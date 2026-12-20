@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/20 09:00:00",
-  "usd_jpy": 161.7,
+  "updated_at": "2026/12/20 10:00:00",
+  "usd_jpy": 161.71,
   "series": {
     "18promax": [
       {
@@ -156,7 +156,7 @@
             "rakuen": 329000,
             "rShift": "up",
             "rudeya": 329000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 329000,
             "mShift": "",
             "mobaste": 331000,
@@ -172,7 +172,7 @@
             "rakuen": 330000,
             "rShift": "up",
             "rudeya": 331000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 331000,
             "mShift": "",
             "mobaste": 331000,
@@ -188,7 +188,7 @@
             "rakuen": 330000,
             "rShift": "up",
             "rudeya": 330000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 330000,
             "mShift": "",
             "mobaste": 331000,
@@ -204,7 +204,7 @@
             "rakuen": 330000,
             "rShift": "up",
             "rudeya": 331000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 331000,
             "mShift": "",
             "mobaste": 331000,
@@ -228,9 +228,9 @@
             "rudeya": 395000,
             "uShift": "up",
             "mobilemix": 395000,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 395000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "横ばい→"
           },
           {
@@ -244,9 +244,9 @@
             "rudeya": 385000,
             "uShift": "up",
             "mobilemix": 385000,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 385000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "横ばい→"
           },
           {
@@ -260,9 +260,9 @@
             "rudeya": 385000,
             "uShift": "up",
             "mobilemix": 380000,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 385000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "横ばい→"
           },
           {
@@ -276,9 +276,9 @@
             "rudeya": 385000,
             "uShift": "up",
             "mobilemix": 385000,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 385000,
-            "sShift": "up",
+            "sShift": "",
             "trend": "横ばい→"
           }
         ]
@@ -298,9 +298,9 @@
             "rakuen": 207000,
             "rShift": "up",
             "rudeya": 207000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 207000,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 208000,
             "sShift": "up",
             "trend": "下降↓"
@@ -370,7 +370,7 @@
             "rudeya": null,
             "uShift": "",
             "mobilemix": 241500,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 241500,
             "sShift": "",
             "trend": "横ばい→"
@@ -386,7 +386,7 @@
             "rudeya": null,
             "uShift": "",
             "mobilemix": 241500,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 241500,
             "sShift": "",
             "trend": "横ばい→"
@@ -402,7 +402,7 @@
             "rudeya": null,
             "uShift": "",
             "mobilemix": 236500,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 241500,
             "sShift": "",
             "trend": "上昇↑"
@@ -418,7 +418,7 @@
             "rudeya": null,
             "uShift": "",
             "mobilemix": 241500,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 241500,
             "sShift": "",
             "trend": "横ばい→"
@@ -580,9 +580,9 @@
             "rakuen": 347000,
             "rShift": "up",
             "rudeya": 347000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 349000,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 347000,
             "sShift": "",
             "trend": "下降↓"
@@ -596,9 +596,9 @@
             "rakuen": 348000,
             "rShift": "up",
             "rudeya": 349000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 349000,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 349000,
             "sShift": "",
             "trend": "下降↓"
@@ -656,9 +656,9 @@
             "rakuen": 457000,
             "rShift": "up",
             "rudeya": 458000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 458000,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 456000,
             "sShift": "",
             "trend": "下降↓"
@@ -672,9 +672,9 @@
             "rakuen": 457000,
             "rShift": "up",
             "rudeya": 458000,
-            "uShift": "up",
+            "uShift": "",
             "mobilemix": 458000,
-            "mShift": "up",
+            "mShift": "",
             "mobaste": 456000,
             "sShift": "",
             "trend": "下降↓"
