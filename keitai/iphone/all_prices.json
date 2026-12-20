@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/21 07:00:01",
+  "updated_at": "2026/12/21 08:00:00",
   "usd_jpy": 161.71,
   "series": {
     "18promax": [
@@ -139,7 +139,7 @@
             "mShift": "down",
             "mobaste": 261500,
             "sShift": "",
-            "trend": "横ばい→"
+            "trend": "上昇↑"
           }
         ]
       },
@@ -193,7 +193,7 @@
             "mShift": "",
             "mobaste": 331000,
             "sShift": "",
-            "trend": "上昇↑"
+            "trend": "下降↓"
           },
           {
             "name": "グレイシャー",
