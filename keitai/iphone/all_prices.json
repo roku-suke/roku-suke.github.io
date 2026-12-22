@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/22 11:00:00",
+  "updated_at": "2026/12/22 12:00:01",
   "usd_jpy": 161.69,
   "series": {
     "18promax": [
@@ -9,9 +9,9 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 229000,
+            "chome": 230500,
             "cShift": "up",
-            "ichiban": 229000,
+            "ichiban": 230000,
             "iShift": "up",
             "rakuen": 229000,
             "rShift": "up",
@@ -19,15 +19,15 @@
             "uShift": "up",
             "mobilemix": 230500,
             "mShift": "up",
-            "mobaste": 229000,
+            "mobaste": 230000,
             "sShift": "up",
             "trend": "上昇↑"
           },
           {
             "name": "ブラック",
-            "chome": 222500,
+            "chome": 223500,
             "cShift": "up",
-            "ichiban": 222500,
+            "ichiban": 223000,
             "iShift": "up",
             "rakuen": 222500,
             "rShift": "up",
@@ -35,15 +35,15 @@
             "uShift": "up",
             "mobilemix": 223000,
             "mShift": "",
-            "mobaste": 229000,
+            "mobaste": 230000,
             "sShift": "up",
             "trend": "上昇↑"
           },
           {
             "name": "シルバー",
-            "chome": 221500,
+            "chome": 222500,
             "cShift": "up",
-            "ichiban": 221500,
+            "ichiban": 222000,
             "iShift": "up",
             "rakuen": 221500,
             "rShift": "up",
@@ -51,15 +51,15 @@
             "uShift": "up",
             "mobilemix": 220500,
             "mShift": "up",
-            "mobaste": 229000,
+            "mobaste": 230000,
             "sShift": "up",
             "trend": "上昇↑"
           },
           {
             "name": "グレイシャー",
-            "chome": 222500,
+            "chome": 223500,
             "cShift": "up",
-            "ichiban": 222500,
+            "ichiban": 223000,
             "iShift": "up",
             "rakuen": 222500,
             "rShift": "up",
@@ -67,7 +67,7 @@
             "uShift": "up",
             "mobilemix": 223000,
             "mShift": "",
-            "mobaste": 229000,
+            "mobaste": 230000,
             "sShift": "up",
             "trend": "上昇↑"
           }
@@ -79,66 +79,66 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 260000,
-            "cShift": "",
-            "ichiban": 260000,
-            "iShift": "",
+            "chome": 260500,
+            "cShift": "up",
+            "ichiban": 260500,
+            "iShift": "up",
             "rakuen": 260000,
             "rShift": "",
             "rudeya": 260500,
             "uShift": "up",
             "mobilemix": 260500,
             "mShift": "up",
-            "mobaste": 261500,
-            "sShift": "",
+            "mobaste": 262000,
+            "sShift": "up",
             "trend": "上昇↑"
           },
           {
             "name": "ブラック",
-            "chome": 261500,
-            "cShift": "",
-            "ichiban": 261500,
-            "iShift": "",
+            "chome": 262000,
+            "cShift": "up",
+            "ichiban": 262000,
+            "iShift": "up",
             "rakuen": 261500,
             "rShift": "",
             "rudeya": 262000,
             "uShift": "up",
             "mobilemix": 261500,
             "mShift": "",
-            "mobaste": 261500,
-            "sShift": "",
+            "mobaste": 262000,
+            "sShift": "up",
             "trend": "上昇↑"
           },
           {
             "name": "シルバー",
-            "chome": 261500,
-            "cShift": "",
-            "ichiban": 261500,
-            "iShift": "",
+            "chome": 262000,
+            "cShift": "up",
+            "ichiban": 262000,
+            "iShift": "up",
             "rakuen": 261500,
             "rShift": "",
             "rudeya": 262000,
             "uShift": "up",
             "mobilemix": 261500,
             "mShift": "",
-            "mobaste": 261500,
-            "sShift": "",
+            "mobaste": 262000,
+            "sShift": "up",
             "trend": "上昇↑"
           },
           {
             "name": "グレイシャー",
-            "chome": 261500,
-            "cShift": "",
-            "ichiban": 261500,
-            "iShift": "",
+            "chome": 262000,
+            "cShift": "up",
+            "ichiban": 262000,
+            "iShift": "up",
             "rakuen": 261500,
             "rShift": "",
             "rudeya": 262000,
             "uShift": "up",
             "mobilemix": 261500,
             "mShift": "",
-            "mobaste": 261500,
-            "sShift": "",
+            "mobaste": 262000,
+            "sShift": "up",
             "trend": "上昇↑"
           }
         ]
@@ -209,7 +209,7 @@
             "mShift": "",
             "mobaste": 331000,
             "sShift": "",
-            "trend": "横ばい→"
+            "trend": "上昇↑"
           }
         ]
       },
@@ -573,13 +573,13 @@
         "colors": [
           {
             "name": "スターホワイト",
-            "chome": 348000,
+            "chome": 350000,
             "cShift": "up",
-            "ichiban": 348000,
+            "ichiban": 350000,
             "iShift": "up",
             "rakuen": 347000,
             "rShift": "",
-            "rudeya": 348000,
+            "rudeya": 350000,
             "uShift": "up",
             "mobilemix": 350000,
             "mShift": "up",
@@ -611,8 +611,8 @@
         "colors": [
           {
             "name": "スターホワイト",
-            "chome": 384000,
-            "cShift": "",
+            "chome": 385500,
+            "cShift": "up",
             "ichiban": 384000,
             "iShift": "up",
             "rakuen": 384000,
@@ -621,14 +621,14 @@
             "uShift": "",
             "mobilemix": 387500,
             "mShift": "up",
-            "mobaste": 386000,
+            "mobaste": 387500,
             "sShift": "up",
             "trend": "下降↓"
           },
           {
             "name": "ナイトスカイ",
-            "chome": 386000,
-            "cShift": "",
+            "chome": 387500,
+            "cShift": "up",
             "ichiban": 386000,
             "iShift": "up",
             "rakuen": 386000,
@@ -637,7 +637,7 @@
             "uShift": "",
             "mobilemix": 387500,
             "mShift": "up",
-            "mobaste": 386000,
+            "mobaste": 387500,
             "sShift": "up",
             "trend": "下降↓"
           }
@@ -649,8 +649,8 @@
         "colors": [
           {
             "name": "スターホワイト",
-            "chome": 458000,
-            "cShift": "",
+            "chome": 459200,
+            "cShift": "up",
             "ichiban": 458000,
             "iShift": "",
             "rakuen": 458000,
@@ -659,14 +659,14 @@
             "uShift": "",
             "mobilemix": 459200,
             "mShift": "up",
-            "mobaste": 458000,
+            "mobaste": 459000,
             "sShift": "up",
             "trend": "下降↓"
           },
           {
             "name": "ナイトスカイ",
-            "chome": 458000,
-            "cShift": "",
+            "chome": 459200,
+            "cShift": "up",
             "ichiban": 458000,
             "iShift": "",
             "rakuen": 458000,
@@ -675,7 +675,7 @@
             "uShift": "",
             "mobilemix": 459200,
             "mShift": "up",
-            "mobaste": 458000,
+            "mobaste": 459000,
             "sShift": "up",
             "trend": "下降↓"
           }
@@ -687,8 +687,8 @@
         "colors": [
           {
             "name": "スターホワイト",
-            "chome": 538000,
-            "cShift": "",
+            "chome": 540000,
+            "cShift": "up",
             "ichiban": 538000,
             "iShift": "",
             "rakuen": 535000,
@@ -697,14 +697,14 @@
             "uShift": "",
             "mobilemix": null,
             "mShift": "",
-            "mobaste": 538000,
+            "mobaste": 540000,
             "sShift": "up",
             "trend": "下降↓"
           },
           {
             "name": "ナイトスカイ",
-            "chome": 538000,
-            "cShift": "",
+            "chome": 540000,
+            "cShift": "up",
             "ichiban": 538000,
             "iShift": "",
             "rakuen": 535000,
@@ -713,7 +713,7 @@
             "uShift": "",
             "mobilemix": null,
             "mShift": "",
-            "mobaste": 538000,
+            "mobaste": 540000,
             "sShift": "up",
             "trend": "下降↓"
           }
