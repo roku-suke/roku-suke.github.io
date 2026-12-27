@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/27 20:00:00",
+  "updated_at": "2026/12/27 21:00:00",
   "usd_jpy": 161.92,
   "series": {
     "18promax": [
@@ -452,7 +452,7 @@
             "ichiban": 299500,
             "iShift": "",
             "rakuen": 300000,
-            "rShift": "up",
+            "rShift": "",
             "rudeya": null,
             "uShift": "",
             "mobilemix": 301700,
@@ -468,7 +468,7 @@
             "ichiban": 299500,
             "iShift": "",
             "rakuen": 300000,
-            "rShift": "up",
+            "rShift": "",
             "rudeya": null,
             "uShift": "",
             "mobilemix": 301700,
@@ -484,7 +484,7 @@
             "ichiban": 299500,
             "iShift": "",
             "rakuen": 300000,
-            "rShift": "up",
+            "rShift": "",
             "rudeya": null,
             "uShift": "",
             "mobilemix": 301700,
@@ -661,7 +661,7 @@
             "mShift": "",
             "mobaste": 460000,
             "sShift": "down",
-            "trend": "下降↓"
+            "trend": "横ばい→"
           },
           {
             "name": "ナイトスカイ",
