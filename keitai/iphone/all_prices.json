@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/27 09:00:00",
-  "usd_jpy": 161.89,
+  "updated_at": "2026/12/27 10:00:00",
+  "usd_jpy": 161.92,
   "series": {
     "18promax": [
       {
@@ -11,8 +11,8 @@
             "name": "バーガンディ",
             "chome": 231500,
             "cShift": "up",
-            "ichiban": 231500,
-            "iShift": "up",
+            "ichiban": 230000,
+            "iShift": "down",
             "rakuen": 231000,
             "rShift": "down",
             "rudeya": 231500,
@@ -623,7 +623,7 @@
             "mShift": "up",
             "mobaste": 393000,
             "sShift": "up",
-            "trend": "下降↓"
+            "trend": "横ばい→"
           },
           {
             "name": "ナイトスカイ",
@@ -651,8 +651,8 @@
             "name": "スターホワイト",
             "chome": 461500,
             "cShift": "up",
-            "ichiban": 462000,
-            "iShift": "up",
+            "ichiban": 460000,
+            "iShift": "down",
             "rakuen": 459000,
             "rShift": "down",
             "rudeya": 462000,
@@ -667,8 +667,8 @@
             "name": "ナイトスカイ",
             "chome": 462000,
             "cShift": "up",
-            "ichiban": 462000,
-            "iShift": "up",
+            "ichiban": 460000,
+            "iShift": "down",
             "rakuen": 459000,
             "rShift": "down",
             "rudeya": 462000,
