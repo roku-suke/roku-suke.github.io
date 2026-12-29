@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/29 14:00:00",
+  "updated_at": "2026/12/29 15:00:00",
   "usd_jpy": 162.57,
   "series": {
     "18promax": [
@@ -659,7 +659,7 @@
             "uShift": "down",
             "mobilemix": 463000,
             "mShift": "",
-            "mobaste": 455000,
+            "mobaste": 445000,
             "sShift": "down",
             "trend": "横ばい→"
           },
@@ -675,7 +675,7 @@
             "uShift": "down",
             "mobilemix": 463000,
             "mShift": "",
-            "mobaste": 455000,
+            "mobaste": 445000,
             "sShift": "down",
             "trend": "横ばい→"
           }
