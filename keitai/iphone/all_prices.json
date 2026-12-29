@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/29 23:00:00",
+  "updated_at": "2026/12/30 00:00:00",
   "usd_jpy": 162.57,
   "series": {
     "18promax": [
@@ -303,7 +303,7 @@
             "mShift": "",
             "mobaste": 207500,
             "sShift": "down",
-            "trend": "横ばい→"
+            "trend": "上昇↑"
           },
           {
             "name": "ブラック",
@@ -373,7 +373,7 @@
             "mShift": "",
             "mobaste": 241500,
             "sShift": "down",
-            "trend": "横ばい→"
+            "trend": "上昇↑"
           },
           {
             "name": "ブラック",
