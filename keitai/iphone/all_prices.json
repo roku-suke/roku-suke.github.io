@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/30 09:00:00",
-  "usd_jpy": 162.57,
+  "updated_at": "2026/12/30 10:00:00",
+  "usd_jpy": 162.68,
   "series": {
     "18promax": [
       {
@@ -12,7 +12,7 @@
             "chome": 231500,
             "cShift": "",
             "ichiban": 231000,
-            "iShift": "up",
+            "iShift": "",
             "rakuen": 229000,
             "rShift": "up",
             "rudeya": 230500,
@@ -512,7 +512,7 @@
             "mobilemix": null,
             "mShift": "",
             "mobaste": 368000,
-            "sShift": "down",
+            "sShift": "",
             "trend": "下降↓"
           },
           {
@@ -528,7 +528,7 @@
             "mobilemix": null,
             "mShift": "",
             "mobaste": 368000,
-            "sShift": "down",
+            "sShift": "",
             "trend": "上昇↑"
           },
           {
@@ -544,7 +544,7 @@
             "mobilemix": null,
             "mShift": "",
             "mobaste": 368000,
-            "sShift": "down",
+            "sShift": "",
             "trend": "上昇↑"
           },
           {
@@ -560,7 +560,7 @@
             "mobilemix": null,
             "mShift": "",
             "mobaste": 368000,
-            "sShift": "down",
+            "sShift": "",
             "trend": "上昇↑"
           }
         ]
@@ -650,7 +650,7 @@
           {
             "name": "スターホワイト",
             "chome": 460000,
-            "cShift": "down",
+            "cShift": "",
             "ichiban": 460000,
             "iShift": "",
             "rakuen": 450000,
@@ -666,7 +666,7 @@
           {
             "name": "ナイトスカイ",
             "chome": 460000,
-            "cShift": "down",
+            "cShift": "",
             "ichiban": 460000,
             "iShift": "",
             "rakuen": 450000,
