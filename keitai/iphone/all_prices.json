@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/31 21:00:00",
+  "updated_at": "2026/12/31 22:00:00",
   "usd_jpy": 162.46,
   "series": {
     "18promax": [
@@ -529,7 +529,7 @@
             "mShift": "",
             "mobaste": 368000,
             "sShift": "",
-            "trend": "上昇↑"
+            "trend": "横ばい→"
           },
           {
             "name": "シルバー",
@@ -545,7 +545,7 @@
             "mShift": "",
             "mobaste": 368000,
             "sShift": "",
-            "trend": "上昇↑"
+            "trend": "横ばい→"
           },
           {
             "name": "グレイシャー",
@@ -561,7 +561,7 @@
             "mShift": "",
             "mobaste": 368000,
             "sShift": "",
-            "trend": "上昇↑"
+            "trend": "横ばい→"
           }
         ]
       }
