@@ -33,16 +33,6 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tw8so.mmy99b4f.g00tw8so.mmy9a740/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjanpara%2F238002320-238%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjanpara%2Fi%2F10964976%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       },
       {
-        "shop": "らいぶshop",
-        "shop_code": "lcs-live",
-        "price": 25605,
-        "profit": -2805,
-        "profit_rate": -10.95,
-        "postage_flag": 1,
-        "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10021495%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10021370%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      },
-      {
         "shop": "TB SHOP 楽天市場",
         "shop_code": "tbshop",
         "price": 25870,
@@ -51,9 +41,19 @@
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00utsmo.mmy99a24.g00utsmo.mmy9adfa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftbshop%2F4549995725025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftbshop%2Fi%2F10000199%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      },
+      {
+        "shop": "楽天モバイル公式",
+        "shop_code": "rakutenmobile-store",
+        "price": 27800,
+        "profit": -5000,
+        "profit_rate": -17.99,
+        "postage_flag": 1,
+        "is_official": true,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00tof9o.mmy99f34.g00tof9o.mmy9ae54/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fapple-rm2609007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenmobile-store%2Fi%2F10001994%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirPods 5 MKFW4J/A",
@@ -109,7 +109,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F4549995725049%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10195833%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini 2 MGHJ4J/A ミッドナイト",
@@ -154,7 +154,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qj7mo.mmy99b27.g00qj7mo.mmy9a23b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-rise%2Fp000000995764%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-rise%2Fi%2F23286016%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini 2 MGHK4J/A ホワイト",
@@ -199,7 +199,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00rd00o.mmy99ced.g00rd00o.mmy9a93c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000995765%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-cutestyle%2Fi%2F19802857%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini 2 MGHL4J/A グリーン",
@@ -234,7 +234,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qet1o.mmy997a4.g00qet1o.mmy9a0f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F22390544%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecjoy%2Fi%2F93096862%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini 2 MGHM4J/A ブルー",
@@ -248,7 +248,7 @@
     "chome_url": "https://www.1-chome.com/wineDetail/12354/12391",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini 2 MGKR4J/A ピンク",
@@ -293,7 +293,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10022010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10021847%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple Magic Trackpad（Multi-Touch対応）ホワイト MXK93ZA/A",
@@ -338,7 +338,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00q4p0o.mmy999d7.g00q4p0o.mmy9a8ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fexcellar%2F1000031659%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fexcellar%2Fi%2F13688612%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirPods 4 MXP63J/A",
@@ -352,16 +352,6 @@
     "chome_url": "https://www.1-chome.com/wineDetail/6056/6056",
     "official_top3": [],
     "all_top3": [
-      {
-        "shop": "らいぶshop",
-        "shop_code": "lcs-live",
-        "price": 19099,
-        "profit": -3399,
-        "profit_rate": -17.8,
-        "postage_flag": 1,
-        "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10016661%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10016575%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      },
       {
         "shop": "HOSHIGULF 楽天",
         "shop_code": "hoshigulf",
@@ -381,9 +371,19 @@
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00trgdo.mmy99dc5.g00trgdo.mmy9ad26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ficockaden%2Fmxp63ja%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ficockaden%2Fi%2F10004517%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      },
+      {
+        "shop": "くらしの架け橋楽天市場店",
+        "shop_code": "c-garden",
+        "price": 19700,
+        "profit": -4000,
+        "profit_rate": -20.3,
+        "postage_flag": 1,
+        "is_official": false,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00t9iqo.mmy99774.g00t9iqo.mmy9af42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fc-garden%2Fapairpods4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fc-garden%2Fi%2F10000507%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirPods 4 MXP93J/A 【アクティブノイズキャンセリング搭載】",
@@ -429,17 +429,17 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u2c1o.mmy996a5.g00u2c1o.mmy9a782/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchisaya%2Fairpods4-no%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchisaya%2Fi%2F10004032%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       },
       {
-        "shop": "じゃんぱら楽天市場店",
-        "shop_code": "janpara",
-        "price": 19980,
-        "profit": -2980,
-        "profit_rate": -14.91,
+        "shop": "らいぶshop",
+        "shop_code": "lcs-live",
+        "price": 20019,
+        "profit": -3019,
+        "profit_rate": -15.08,
         "postage_flag": 1,
         "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00tw8so.mmy99b4f.g00tw8so.mmy9a740/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjanpara%2F224009374-240%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjanpara%2Fi%2F10963504%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10016658%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10016572%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirPods Pro 第2世代 MTJV3J/A USB-Cコネクタ",
@@ -484,7 +484,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qj7mo.mmy99b27.g00qj7mo.mmy9a23b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-rise%2Fp000000844252%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-rise%2Fi%2F23263348%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirPods Max 2 ミッドナイト MHWK4ZA/A",
@@ -529,7 +529,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F4549995687149%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10195056%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirPods Max 2 スターライト MHWL4ZA/A",
@@ -574,7 +574,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qet1o.mmy997a4.g00qet1o.mmy9a0f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F22085471%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecjoy%2Fi%2F93093435%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirPods Max 2 ブルー MHWM4ZA/A",
@@ -619,7 +619,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0bro.mmy99f04.g00s0bro.mmy9a1a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwinkstore%2F273436%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwinkstore%2Fi%2F10042096%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirPods Max 2 オレンジ MHWN4ZA/A",
@@ -664,7 +664,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tw8so.mmy99b4f.g00tw8so.mmy9a740/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjanpara%2F72368040-243%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjanpara%2Fi%2F10983339%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirPods Max 2 パープル MHWP4ZA/A",
@@ -681,9 +681,9 @@
       {
         "shop": "らいぶshop",
         "shop_code": "lcs-live",
-        "price": 72969,
-        "profit": -13469,
-        "profit_rate": -18.46,
+        "price": 72959,
+        "profit": -13459,
+        "profit_rate": -18.45,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10021068%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10020963%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
@@ -691,9 +691,9 @@
       {
         "shop": "ノア商社 楽天市場店",
         "shop_code": "noah-shopping",
-        "price": 72970,
-        "profit": -13470,
-        "profit_rate": -18.46,
+        "price": 72960,
+        "profit": -13460,
+        "profit_rate": -18.45,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3gvo.mmy993ca.g00u3gvo.mmy9aa22/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F4549995687187%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10004184%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
@@ -709,7 +709,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F4549995687187%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10195051%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple HomePod 第2世代 ミッドナイト MDEW4J/A",
@@ -723,7 +723,7 @@
     "chome_url": "https://www.1-chome.com/wineDetail/7891/7921",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple HomePod 第2世代 ホワイト MDEY4J/A",
@@ -737,7 +737,7 @@
     "chome_url": "https://www.1-chome.com/wineDetail/7892/7922",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini 2 MGKR4J/A レッド",
@@ -782,7 +782,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qj7mo.mmy99b27.g00qj7mo.mmy9a23b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-rise%2Fp000001000289%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-rise%2Fi%2F23286202%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini ミッドナイト MTJT3J/A",
@@ -817,7 +817,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qqq0o.mmy99a64.g00qqq0o.mmy9a1db/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjoypre%2F21751457%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjoypre%2Fi%2F58350448%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini ブルー MJ2C3J/A",
@@ -834,9 +834,9 @@
       {
         "shop": "ノア商社 楽天市場店",
         "shop_code": "noah-shopping",
-        "price": 18254,
-        "profit": -8254,
-        "profit_rate": -45.22,
+        "price": 18248,
+        "profit": -8248,
+        "profit_rate": -45.2,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3gvo.mmy993ca.g00u3gvo.mmy9aa22/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F4549995219906%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10001723%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
@@ -844,9 +844,9 @@
       {
         "shop": "MoriMoriStor",
         "shop_code": "sokutei",
-        "price": 18255,
-        "profit": -8255,
-        "profit_rate": -45.22,
+        "price": 18249,
+        "profit": -8249,
+        "profit_rate": -45.2,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F4549995219906%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10186500%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
@@ -862,7 +862,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00twveo.mmy9915e.g00twveo.mmy9a3d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakibasoko%2F4549995219906%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakibasoko%2Fi%2F10002407%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini オレンジ MJ2D3J/A",
@@ -907,7 +907,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qet1o.mmy997a4.g00qet1o.mmy9a0f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F20322841%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecjoy%2Fi%2F93093423%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini イエロー MJ2E3J/A",
@@ -952,7 +952,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00rd00o.mmy99ced.g00rd00o.mmy9a93c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000775630%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-cutestyle%2Fi%2F19780905%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini スペースグレイ MY5G2J/A",
@@ -966,7 +966,7 @@
     "chome_url": "https://www.1-chome.com/wineDetail/1549/1549",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "HomePod mini ホワイト MY5H2J/A",
@@ -1011,7 +1011,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qet1o.mmy997a4.g00qet1o.mmy9a0f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F20282378%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecjoy%2Fi%2F93150237%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirTag (第2世代) (1パック) MFE94ZP/A",
@@ -1067,7 +1067,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9gwo.mmy99193.g00u9gwo.mmy9a2c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcolorfulstar%2F4549995682199%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcolorfulstar%2Fi%2F10002716%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "AirTag (第2世代) (4パック) MFEA4ZP/A",
@@ -1095,22 +1095,12 @@
       {
         "shop": "MoriMoriStor",
         "shop_code": "sokutei",
-        "price": 15804,
-        "profit": -3804,
-        "profit_rate": -24.07,
+        "price": 15979,
+        "profit": -3979,
+        "profit_rate": -24.9,
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxgso.mmy996d9.g00sxgso.mmy9a3c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F4549995682588%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10194530%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
-      },
-      {
-        "shop": "らいぶshop",
-        "shop_code": "lcs-live",
-        "price": 15805,
-        "profit": -3805,
-        "profit_rate": -24.07,
-        "postage_flag": 1,
-        "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1fdo.mmy9914e.g00r1fdo.mmy9a1a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10020294%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10020200%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       },
       {
         "shop": "じゃんぱら楽天市場店",
@@ -1121,9 +1111,19 @@
         "postage_flag": 1,
         "is_official": false,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tw8so.mmy99b4f.g00tw8so.mmy9a740/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjanpara%2F71193929-71%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjanpara%2Fi%2F10960466%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+      },
+      {
+        "shop": "電子問屋ワールドいち",
+        "shop_code": "auc-worldichi",
+        "price": 15980,
+        "profit": -3980,
+        "profit_rate": -24.91,
+        "postage_flag": 1,
+        "is_official": false,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00r2muo.mmy99779.g00r2muo.mmy9ab41/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-worldichi%2F4549995682588%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-worldichi%2Fi%2F10032924%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple Pencil Pro MX2D3ZA/A",
@@ -1179,7 +1179,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tof9o.mmy99f34.g00tof9o.mmy9ae54/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fapple-rm2610002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenmobile-store%2Fi%2F10002057%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple Pencil USB-C MUWA3ZA/A",
@@ -1225,7 +1225,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tof9o.mmy99f34.g00tof9o.mmy9ae54/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fapple-rm2610001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenmobile-store%2Fi%2F10002052%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple TV 4K MLFF4J/A",
@@ -1239,7 +1239,7 @@
     "chome_url": "https://www.1-chome.com/wineDetail/12358/12395",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple TV 4K Wi-Fiモデル 64GB MN873J/A",
@@ -1264,7 +1264,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00twmvo.mmy9926f.g00twmvo.mmy9a8c9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fselectkoh%2Fwho954%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fselectkoh%2Fi%2F10001119%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple TV 4K Wi-Fi + Ethernetモデル 128GB MN893J/A",
@@ -1278,7 +1278,7 @@
     "chome_url": "https://www.1-chome.com/wineDetail/8510/8541",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple Magic Mouse 2 MRME2J/A [スペースグレイ]",
@@ -1292,7 +1292,7 @@
     "chome_url": "https://www.1-chome.com/wineDetail/933/933",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple Magic Mouse MK2E3J/A [ホワイト]",
@@ -1317,7 +1317,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tw8so.mmy99b4f.g00tw8so.mmy9a740/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjanpara%2F65331493-61%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjanpara%2Fi%2F10906765%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple MagSafe充電器 MHXH3AM/A",
@@ -1373,7 +1373,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qet1o.mmy997a4.g00qet1o.mmy9a0f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F20880121%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecjoy%2Fi%2F93047935%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple USB-C Digital AV Multiportアダプタ MUF82ZA/A",
@@ -1418,7 +1418,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3u1o.mmy99c41.g00t3u1o.mmy9a98d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonedayonestyle%2Fmuf82zaa%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fonedayonestyle%2Fi%2F10001680%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple USB-C VGA Multiportアダプタ MJ1L2AM/A",
@@ -1443,7 +1443,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00twveo.mmy9915e.g00twveo.mmy9a3d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakibasoko%2F4547597916322%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakibasoko%2Fi%2F10001302%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple デュアルUSB-Cポート搭載35Wコンパクト電源アダプタ MNWM3AM/A",
@@ -1478,7 +1478,7 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qet1o.mmy997a4.g00qet1o.mmy9a0f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F21817265%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecjoy%2Fi%2F93047739%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple デュアルUSB-Cポート搭載35W電源アダプタ MNWP3AM/A",
@@ -1492,7 +1492,7 @@
     "chome_url": "https://www.1-chome.com/wineDetail/5419/5419",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple Lightning - HDMI Digital AVアダプタ MW2P3AM/A",
@@ -1527,17 +1527,17 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00q37go.mmy993e1.g00q37go.mmy9a05d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakibakan%2F12924%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakibakan%2Fi%2F10175352%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       },
       {
-        "shop": "モバイルショップ nn-",
-        "shop_code": "nnbay",
-        "price": 10990,
-        "profit": -5990,
-        "profit_rate": -54.5,
+        "shop": "アルメリア楽天市場店",
+        "shop_code": "almeria",
+        "price": 11944,
+        "profit": -6944,
+        "profit_rate": -58.14,
         "postage_flag": 1,
         "is_official": false,
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00t8m2o.mmy990b2.g00t8m2o.mmy9a7ed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnnbay%2Fmd826am-a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnnbay%2Fi%2F10000178%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u2zno.mmy992a0.g00u2zno.mmy9ab3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falmeria%2F39082512779%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falmeria%2Fi%2F15162887%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple Magic Trackpad MK2D3ZA/A",
@@ -1551,7 +1551,7 @@
     "chome_url": "https://www.1-chome.com/wineDetail/5850/5850",
     "official_top3": [],
     "all_top3": [],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   },
   {
     "name": "Apple USB-C Digital AV Multiportアダプタ MW5M3ZA/A",
@@ -1596,6 +1596,6 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00urgbo.mmy99c16.g00urgbo.mmy9a1cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhistoria%2Fb0d7h3vpq7%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhistoria%2Fi%2F10041966%2F&rafcid=wsc_i_is_465da92b-c7d4-49bf-b0bd-e435e19ec57f"
       }
     ],
-    "updated_at": "2027-01-01 11:50:00"
+    "updated_at": "2027-01-01 17:50:00"
   }
 ]
