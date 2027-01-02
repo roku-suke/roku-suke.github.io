@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027/01/02 11:00:00",
+  "updated_at": "2027/01/02 12:00:00",
   "usd_jpy": 162.81,
   "series": {
     "18promax": [
@@ -79,8 +79,8 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 264000,
-            "cShift": "",
+            "chome": 263000,
+            "cShift": "down",
             "ichiban": 264000,
             "iShift": "",
             "rakuen": 263500,
@@ -95,8 +95,8 @@
           },
           {
             "name": "ブラック",
-            "chome": 264000,
-            "cShift": "",
+            "chome": 263000,
+            "cShift": "down",
             "ichiban": 264000,
             "iShift": "",
             "rakuen": 263500,
@@ -111,8 +111,8 @@
           },
           {
             "name": "シルバー",
-            "chome": 264000,
-            "cShift": "",
+            "chome": 262000,
+            "cShift": "down",
             "ichiban": 264000,
             "iShift": "",
             "rakuen": 263500,
@@ -127,8 +127,8 @@
           },
           {
             "name": "グレイシャー",
-            "chome": 264000,
-            "cShift": "",
+            "chome": 263000,
+            "cShift": "down",
             "ichiban": 264000,
             "iShift": "",
             "rakuen": 263500,
@@ -149,8 +149,8 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 330000,
-            "cShift": "",
+            "chome": 331000,
+            "cShift": "up",
             "ichiban": 330000,
             "iShift": "",
             "rakuen": 330500,
@@ -165,8 +165,8 @@
           },
           {
             "name": "ブラック",
-            "chome": 332000,
-            "cShift": "",
+            "chome": 331000,
+            "cShift": "down",
             "ichiban": 332000,
             "iShift": "",
             "rakuen": 331500,
@@ -181,8 +181,8 @@
           },
           {
             "name": "シルバー",
-            "chome": 331000,
-            "cShift": "",
+            "chome": 330000,
+            "cShift": "down",
             "ichiban": 331000,
             "iShift": "",
             "rakuen": 330500,
@@ -251,8 +251,8 @@
           },
           {
             "name": "シルバー",
-            "chome": 384000,
-            "cShift": "",
+            "chome": 375000,
+            "cShift": "down",
             "ichiban": 384000,
             "iShift": "",
             "rakuen": 380000,
@@ -291,8 +291,8 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 210500,
-            "cShift": "",
+            "chome": 209500,
+            "cShift": "down",
             "ichiban": 210500,
             "iShift": "",
             "rakuen": 210000,
@@ -307,8 +307,8 @@
           },
           {
             "name": "ブラック",
-            "chome": 210500,
-            "cShift": "",
+            "chome": 209500,
+            "cShift": "down",
             "ichiban": 210500,
             "iShift": "",
             "rakuen": 210000,
@@ -323,8 +323,8 @@
           },
           {
             "name": "シルバー",
-            "chome": 210500,
-            "cShift": "",
+            "chome": 206500,
+            "cShift": "down",
             "ichiban": 210500,
             "iShift": "",
             "rakuen": 210000,
@@ -339,8 +339,8 @@
           },
           {
             "name": "グレイシャー",
-            "chome": 210500,
-            "cShift": "",
+            "chome": 209500,
+            "cShift": "down",
             "ichiban": 210500,
             "iShift": "",
             "rakuen": 210000,
@@ -361,8 +361,8 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 244500,
-            "cShift": "",
+            "chome": 243500,
+            "cShift": "down",
             "ichiban": 244500,
             "iShift": "",
             "rakuen": 244000,
@@ -377,8 +377,8 @@
           },
           {
             "name": "ブラック",
-            "chome": 244500,
-            "cShift": "",
+            "chome": 243500,
+            "cShift": "down",
             "ichiban": 244500,
             "iShift": "",
             "rakuen": 244000,
@@ -393,8 +393,8 @@
           },
           {
             "name": "シルバー",
-            "chome": 242500,
-            "cShift": "",
+            "chome": 241500,
+            "cShift": "down",
             "ichiban": 242500,
             "iShift": "",
             "rakuen": 242500,
@@ -409,8 +409,8 @@
           },
           {
             "name": "グレイシャー",
-            "chome": 244500,
-            "cShift": "",
+            "chome": 243500,
+            "cShift": "down",
             "ichiban": 244500,
             "iShift": "",
             "rakuen": 244000,
@@ -431,8 +431,8 @@
         "colors": [
           {
             "name": "バーガンディ",
-            "chome": 305500,
-            "cShift": "",
+            "chome": 300500,
+            "cShift": "down",
             "ichiban": 305500,
             "iShift": "",
             "rakuen": 304000,
@@ -573,8 +573,8 @@
         "colors": [
           {
             "name": "スターホワイト",
-            "chome": 354500,
-            "cShift": "",
+            "chome": 354000,
+            "cShift": "down",
             "ichiban": 354500,
             "iShift": "",
             "rakuen": 350000,
@@ -649,8 +649,8 @@
         "colors": [
           {
             "name": "スターホワイト",
-            "chome": 460000,
-            "cShift": "",
+            "chome": 455000,
+            "cShift": "down",
             "ichiban": 460000,
             "iShift": "",
             "rakuen": 450000,
@@ -665,8 +665,8 @@
           },
           {
             "name": "ナイトスカイ",
-            "chome": 460000,
-            "cShift": "",
+            "chome": 455000,
+            "cShift": "down",
             "ichiban": 460000,
             "iShift": "",
             "rakuen": 450000,
@@ -687,8 +687,8 @@
         "colors": [
           {
             "name": "スターホワイト",
-            "chome": 542000,
-            "cShift": "",
+            "chome": 541000,
+            "cShift": "down",
             "ichiban": 542000,
             "iShift": "",
             "rakuen": 530000,
